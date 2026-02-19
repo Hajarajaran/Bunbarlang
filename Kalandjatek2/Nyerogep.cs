@@ -122,7 +122,7 @@ namespace Bunbarlang
                 Console.WriteLine("\n\nMinden szám páratlan (2x)");
             }
 
-            data.GameTimeline.Add(new GameTimeline("Rulett", data.Player.Egyenleg - regiEgyenleg));
+            data.GameTimeline.Add(new GameTimeline("Nyerőgép", data.Player.Egyenleg - regiEgyenleg));
 
             if (regiEgyenleg < data.Player.Egyenleg)
             {

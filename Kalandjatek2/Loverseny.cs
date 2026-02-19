@@ -185,7 +185,7 @@ $@"                                     │ +-----------------------------+-----
                 }
             }
 
-            data.GameTimeline.Add(new GameTimeline("Rulett", data.Player.Egyenleg - regiEgyenleg));
+            data.GameTimeline.Add(new GameTimeline("Lóverseny", data.Player.Egyenleg - regiEgyenleg));
 
             if (regiEgyenleg < data.Player.Egyenleg)
             {
