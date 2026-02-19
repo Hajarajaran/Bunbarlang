@@ -75,7 +75,7 @@ $@"                                     │ +-----------------------------+-----
             while (!kilephet)
             {
                 AnsiConsole.MarkupLine($"\nEgyenleg: [green]{data.Player.Egyenleg} Ft[/]");
-                Console.Write("Add meg a fogadás összegét (min. 100 Ft): ");//a szabályokat nyugodtan írd át, vagy vedd ki ha gondolod
+                Console.Write("Add meg a fogadás összegét (min. 100 Ft): ");
                 string input = Console.ReadLine();
                 bool csakSzamTetInput = input.All(char.IsDigit);
 
@@ -87,7 +87,6 @@ $@"                                     │ +-----------------------------+-----
                         Console.WriteLine();
                         kilephet = true;
                     }
-                    // Fogadás megadása
                     else if (tet <= data.Player.Egyenleg && tet >= 100)
                     {
                         data.Player.Egyenleg -= tet;
@@ -99,7 +98,7 @@ $@"                                     │ +-----------------------------+-----
                         while (!kilephetFogadas)
                         {
                             fogadas = new List<object>();
-                            Console.Write("Add meg a ló sorszámát: ");//a szabályokat nyugodtan írd át, vagy vedd ki ha gondolod
+                            Console.Write("Add meg a ló sorszámát: ");
                             string inputFogadas = Console.ReadLine();
 
                             bool csakSzam = inputFogadas.All(char.IsDigit);
@@ -135,8 +134,8 @@ $@"                                     │ +-----------------------------+-----
             List<int> kotojelek = new List<int>();
             string celvonalSzokoz = new string(' ', 104);
             Console.WriteLine($"{celvonalSzokoz}| CÉL");
-			Console.WriteLine("\n\n\n\n\n");
-			Console.SetCursorPosition(0, Console.CursorTop - 6);
+			//Console.WriteLine("\n\n\n\n\n");
+			//Console.SetCursorPosition(0, Console.CursorTop - 6);
 			int eredetiSorPozicio = Console.CursorTop;
             int oszlopPozicio = Console.CursorLeft + 4;
             for (int i = 0; i < loAdatok.Count; i++)
