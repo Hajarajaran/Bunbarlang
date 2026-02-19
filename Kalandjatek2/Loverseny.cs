@@ -135,7 +135,9 @@ $@"                                     │ +-----------------------------+-----
             List<int> kotojelek = new List<int>();
             string celvonalSzokoz = new string(' ', 104);
             Console.WriteLine($"{celvonalSzokoz}| CÉL");
-            int eredetiSorPozicio = Console.CursorTop;
+			Console.WriteLine("\n\n\n\n\n");
+			Console.SetCursorPosition(0, Console.CursorTop - 6);
+			int eredetiSorPozicio = Console.CursorTop;
             int oszlopPozicio = Console.CursorLeft + 4;
             for (int i = 0; i < loAdatok.Count; i++)
             {
